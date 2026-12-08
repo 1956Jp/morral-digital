@@ -1,11 +1,11 @@
 const IC={
-"Bolivariano":'<svg class="ic" viewBox="0 0 64 64" fill="currentColor"><path d="M26 6l4-3 4 3v32h-8z"/><rect x="18" y="38" width="24" height="5" rx="2"/><rect x="28" y="43" width="4" height="12"/><circle cx="30" cy="57" r="3"/><path d="M50 8l2.4 5 5.6.8-4 4 1 5.4-5-2.7-5 2.7 1-5.4-4-4 5.6-.8z"/></svg>',
-"Antiimperialista":'<svg class="ic" viewBox="0 0 64 64" fill="currentColor"><rect x="19" y="26" width="28" height="22" rx="6"/><rect x="19" y="14" width="6.5" height="16" rx="3.2"/><rect x="26.5" y="10" width="6.5" height="19" rx="3.2"/><rect x="34" y="11" width="6.5" height="18" rx="3.2"/><rect x="41" y="15" width="6.5" height="15" rx="3.2"/><rect x="23" y="49" width="20" height="9" rx="2"/></svg>',
-"Latinoamericano":'<svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="32" cy="32" r="10" fill="currentColor"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7 7M43.4 43.4l7 7M13.6 50.4l7-7M43.4 20.6l7-7"/></svg>',
-"Martiano":'<svg class="ic" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M32 20c-5-5-13-8-22-7v30c9-1 17 2 22 7z"/><path d="M32 20c5-5 13-8 22-7v30c-9-1-17 2-22 7z"/><path d="M32 20v30"/></svg>',
-"Zapatista":'<svg class="ic" viewBox="0 0 64 64" fill="currentColor"><path d="M32 12c7 0 12 8 13 18l1 5H18l1-5c1-10 6-18 13-18z"/><rect x="17" y="31" width="30" height="6" rx="3"/><ellipse cx="32" cy="42" rx="27" ry="7"/></svg>',
-"Marxista":'<svg class="ic" viewBox="0 0 64 64" fill="currentColor"><rect x="28" y="24" width="8" height="34" rx="4"/><rect x="14" y="8" width="36" height="17" rx="4"/><path d="M50 40l10 10-7 7-10-10z"/></svg>',
-"Clásico":'<svg class="ic" viewBox="0 0 64 64" fill="currentColor"><path d="M32 4 6 19h52z"/><rect x="6" y="19" width="52" height="5"/><rect x="14" y="24" width="4" height="24"/><rect x="25" y="24" width="4" height="24"/><rect x="36" y="24" width="4" height="24"/><rect x="47" y="24" width="4" height="24"/><rect x="8" y="48" width="48" height="5" rx="1"/><rect x="4" y="55" width="56" height="6" rx="2"/></svg>'};
+"Bolivariano":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="currentColor"><path d="M26 6l4-3 4 3v32h-8z"/><rect x="18" y="38" width="24" height="5" rx="2"/><rect x="28" y="43" width="4" height="12"/><circle cx="30" cy="57" r="3"/><path d="M50 8l2.4 5 5.6.8-4 4 1 5.4-5-2.7-5 2.7 1-5.4-4-4 5.6-.8z"/></svg>',
+"Antiimperialista":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="currentColor"><rect x="19" y="26" width="28" height="22" rx="6"/><rect x="19" y="14" width="6.5" height="16" rx="3.2"/><rect x="26.5" y="10" width="6.5" height="19" rx="3.2"/><rect x="34" y="11" width="6.5" height="18" rx="3.2"/><rect x="41" y="15" width="6.5" height="15" rx="3.2"/><rect x="23" y="49" width="20" height="9" rx="2"/></svg>',
+"Latinoamericano":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="32" cy="32" r="10" fill="currentColor"/><path d="M32 6v10M32 48v10M6 32h10M48 32h10M13.6 13.6l7 7M43.4 43.4l7 7M13.6 50.4l7-7M43.4 20.6l7-7"/></svg>',
+"Martiano":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M32 20c-5-5-13-8-22-7v30c9-1 17 2 22 7z"/><path d="M32 20c5-5 13-8 22-7v30c-9-1-17 2-22 7z"/><path d="M32 20v30"/></svg>',
+"Zapatista":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="currentColor"><path d="M32 12c7 0 12 8 13 18l1 5H18l1-5c1-10 6-18 13-18z"/><rect x="17" y="31" width="30" height="6" rx="3"/><ellipse cx="32" cy="42" rx="27" ry="7"/></svg>',
+"Marxista":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="currentColor"><rect x="28" y="24" width="8" height="34" rx="4"/><rect x="14" y="8" width="36" height="17" rx="4"/><path d="M50 40l10 10-7 7-10-10z"/></svg>',
+"Clásico":'<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 64 64" fill="currentColor"><path d="M32 4 6 19h52z"/><rect x="6" y="19" width="52" height="5"/><rect x="14" y="24" width="4" height="24"/><rect x="25" y="24" width="4" height="24"/><rect x="36" y="24" width="4" height="24"/><rect x="47" y="24" width="4" height="24"/><rect x="8" y="48" width="48" height="5" rx="1"/><rect x="4" y="55" width="56" height="6" rx="2"/></svg>'};
 // ==== Configuración central (assets/js/config.js). Si falta, usa respaldo ====
 const CFG=(typeof window!=="undefined"&&window.CFG)||{};
 const _marca=CFG.marca||{},_textos=CFG.textos||{},_pago=CFG.pago||{};
@@ -47,6 +47,8 @@ const clampAporte=v=>{const min=+APOR.montoMin||0,max=+APOR.montoMax||min;return
 let cart=[],cat="Todos",lastMethod="bank",orderCode="",rateCache=null,aporte=0,lastTrigger=null;
 const $=i=>document.getElementById(i),f=n=>"$"+n.toFixed(2);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Fetch con timeout: evita que la interfaz quede esperando si una API no responde.
+async function fetchT(url,opts={},ms=8000){const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);try{return await fetch(url,{...opts,signal:c.signal})}finally{clearTimeout(t)}}
 const newOrder=()=>"MD-"+Math.random().toString(36).slice(2,8).toUpperCase();
 const newFree=()=>"GR-"+Math.random().toString(36).slice(2,8).toUpperCase();
 const bsFmt=n=>new Intl.NumberFormat("es-VE",{style:"currency",currency:"VES",minimumFractionDigits:2}).format(n);
@@ -68,7 +70,7 @@ const ok=r=>Number.isFinite(r)&&r>=RATE_MIN&&r<=RATE_MAX;
 const cands=[
 {url:"https://ve.dolarapi.com/v1/dolares/oficial",fuente:"BCV (oficial)",pick:d=>d.promedio||d.venta||d.compra,fecha:d=>(d.fechaActualizacion||"").slice(0,10)},
 {url:"https://ve.dolarapi.com/v1/dolares",fuente:"BCV (oficial)",pick:d=>{const o=Array.isArray(d)?d.find(x=>x.fuente=="oficial"):null;return o&&(o.promedio||o.venta)},fecha:d=>{const o=Array.isArray(d)?d.find(x=>x.fuente=="oficial"):null;return o?(o.fechaActualizacion||"").slice(0,10):""}}];
-for(const c of cands){try{const r=await fetch(c.url,{cache:"no-store"});if(!r.ok)continue;const d=await r.json();const rate=+c.pick(d);if(ok(rate)){rateCache={rate,fuente:c.fuente,fecha:c.fecha(d)||""};return rateCache}console.warn("Tasa BCV fuera de rango, ignorada:",rate,"(esperado entre "+RATE_MIN+" y "+RATE_MAX+")")}catch(e){}}
+for(const c of cands){try{const r=await fetchT(c.url,{cache:"no-store"},5000);if(!r.ok)continue;const d=await r.json();const rate=+c.pick(d);if(ok(rate)){rateCache={rate,fuente:c.fuente,fecha:c.fecha(d)||""};return rateCache}console.warn("Tasa BCV fuera de rango, ignorada:",rate,"(esperado entre "+RATE_MIN+" y "+RATE_MAX+")")}catch(e){}}
 if(ok(VES_RATE)){rateCache={rate:VES_RATE,fuente:"Tasa BCV configurada (respaldo)",fecha:""};return rateCache}
 return null}
 function waLink(msg){return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`}
@@ -91,7 +93,7 @@ wa.href=waLink(`Hola, envío mi comprobante de aporte en cripto.\nAporte: ${orde
 // o no hay config, no rompe la confirmación. Límite de EmailJS: 1 envío/segundo.
 async function sendMail(tpl,params){
 if(!MAIL_ON||!tpl)return false;
-try{const r=await fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service_id:MAIL.serviceId,template_id:tpl,user_id:MAIL.publicKey,template_params:params})});if(!r.ok){const t=await r.text().catch(()=>"");if(r.status===404||/account not found/i.test(t))console.error("EmailJS: la cuenta (Public Key) no existe o fue desactivada. Revisa config.js → emailjs y el panel de EmailJS.");else if(r.status===400&&/public key is invalid/i.test(t))console.error("EmailJS: Public Key inválida. Revisa config.js → emailjs.publicKey.");else if(r.status===403)console.error("EmailJS: origen no permitido (Allowlist). Añade el dominio del sitio en el panel de EmailJS.");else console.warn("EmailJS",tpl,`HTTP ${r.status}`,t);return false}return true}catch(e){console.warn("EmailJS: fallo de red",tpl,e);return false}}
+try{const r=await fetchT("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({service_id:MAIL.serviceId,template_id:tpl,user_id:MAIL.publicKey,template_params:params})},12000);if(!r.ok){const t=await r.text().catch(()=>"");if(r.status===404||/account not found/i.test(t))console.error("EmailJS: la cuenta (Public Key) no existe o fue desactivada. Revisa config.js → emailjs y el panel de EmailJS.");else if(r.status===400&&/public key is invalid/i.test(t))console.error("EmailJS: Public Key inválida. Revisa config.js → emailjs.publicKey.");else if(r.status===403)console.error("EmailJS: origen no permitido (Allowlist). Añade el dominio del sitio en el panel de EmailJS.");else console.warn("EmailJS",tpl,`HTTP ${r.status}`,t);return false}return true}catch(e){console.warn("EmailJS: fallo de red",tpl,e);return false}}
 // ==== Descarga gratuita: registra el correo del solicitante y le manda el enlace ====
 // Guarda el correo en la tabla `solicitudes` (RLS de solo-INSERT: se consulta
 // desde el panel) y envía al solicitante el enlace al libro desde la cuenta del
@@ -113,7 +115,7 @@ function freeBook(i){
 const b=B[i];if(!b)return;
 closeAll();lastTrigger=document.activeElement;$("pay").classList.add("show");
 const abrir=b[7]?`<a class="btn ghost" style="display:block;width:100%;text-align:center;text-decoration:none;box-sizing:border-box;margin-top:8px" href="${esc(b[7])}" target="_blank" rel="noopener">Abrir el enlace ahora</a>`:"";
-$("pm").innerHTML=`<h2>${esc(b[0])}</h2><p class="note">${esc(b[1])} · ${esc(b[2])}</p><p>Te enviamos el enlace de descarga a tu correo.</p><input type="email" id="fe-em" placeholder="Tu correo"><button class="btn alt" style="width:100%" onclick="freeSend(${i})">Recibir el enlace por correo</button>${abrir}<div id="fe-msg"></div>`}
+$("pm").innerHTML=`<h2>${esc(b[0])}</h2><p class="note">${esc(b[1])} · ${esc(b[2])}</p><p>Te enviamos el enlace de descarga a tu correo.</p><input type="email" id="fe-em" placeholder="Tu correo" autocomplete="email" inputmode="email" aria-label="Tu correo"><button class="btn alt" style="width:100%" onclick="freeSend(${i})">Recibir el enlace por correo</button>${abrir}<div id="fe-msg" role="status" aria-live="polite"></div>`}
 async function freeSend(i){
 const b=B[i];if(!b)return;
 const inp=document.getElementById("fe-em"),msg=document.getElementById("fe-msg");
@@ -138,7 +140,7 @@ closeAll();lastTrigger=document.activeElement;$("pay").classList.add("show");
 const src=b[7]?`<p class="note">También disponible en su fuente original: <a href="${esc(b[7])}" target="_blank" rel="noopener">abrir enlace</a>.</p>`:"";
 $("pm").innerHTML=`<h2>${esc(b[0])}</h2><p class="note">${esc(b[1])} · ${esc(b[2])}</p>
 <p>Descarga el archivo directamente. Si quieres, deja tu correo para recibir también el enlace de la fuente (opcional).</p>
-<input type="email" id="fe-em" placeholder="Tu correo (opcional)"><button class="btn alt" style="width:100%" onclick="descargarFile(${i})">Descargar</button>${src}<div id="fe-msg"></div>`}
+<input type="email" id="fe-em" placeholder="Tu correo (opcional)" autocomplete="email" inputmode="email" aria-label="Tu correo (opcional)"><button class="btn alt" style="width:100%" onclick="descargarFile(${i})">Descargar</button>${src}<div id="fe-msg" role="status" aria-live="polite"></div>`}
 async function descargarFile(i){
 const b=B[i];if(!b)return;
 const inp=document.getElementById("fe-em"),msg=document.getElementById("fe-msg");
@@ -180,11 +182,11 @@ const openUrl=u=>{const a=document.createElement("a");a.href=u;a.target="_blank"
 // best-effort: si no hay config o la red falla, el sitio usa los datos
 // locales (data.js y las reseñas de ejemplo) y sigue funcionando.
 async function sbGet(path){
-const r=await fetch(`${SB_URL}/rest/v1/${path}`,{headers:{apikey:SB_KEY,Authorization:`Bearer ${SB_KEY}`}});
+const r=await fetchT(`${SB_URL}/rest/v1/${path}`,{headers:{apikey:SB_KEY,Authorization:`Bearer ${SB_KEY}`}},8000);
 if(!r.ok)throw new Error("supabase "+r.status);
 return r.json()}
 async function sbInsert(table,row){
-const r=await fetch(`${SB_URL}/rest/v1/${table}`,{method:"POST",headers:{apikey:SB_KEY,Authorization:`Bearer ${SB_KEY}`,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)});
+const r=await fetchT(`${SB_URL}/rest/v1/${table}`,{method:"POST",headers:{apikey:SB_KEY,Authorization:`Bearer ${SB_KEY}`,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify(row)},8000);
 if(!r.ok)throw new Error("supabase "+r.status);
 return true}
 // Catálogo: si Supabase tiene filas activas, sustituye las de data.js
@@ -207,7 +209,7 @@ try{
 const rows=await sbGet("reviews?select=name,rating,comment&status=eq.approved&order=created_at.desc&limit=30");
 if(!Array.isArray(rows)||!rows.length)return;
 cont.innerHTML=rows.map(r=>{const s=Math.min(5,Math.max(1,Math.round(+r.rating||5)));
-return `<div class="q"><span class="stars">${"★".repeat(s)}${"☆".repeat(5-s)}</span><br>“${esc(r.comment)}” <br><small>— ${esc(r.name)}</small></div>`}).join("");
+return `<div class="q"><span class="stars" aria-label="${s} de 5 estrellas">${"★".repeat(s)}${"☆".repeat(5-s)}</span><br>“${esc(r.comment)}” <br><small>— ${esc(r.name)}</small></div>`}).join("");
 }catch(e){}}
 // Actividad por sección: `click` en el menú y `view` al entrar en
 // pantalla (una vez por carga). Solo se registra si hay Supabase.
@@ -239,7 +241,7 @@ applyTheme();toggleSections()}
 // El color se valida a hex o nombre/rgb y se usa solo en style (evita `red;…`).
 const colorSafe=c=>{const s=String(c||"").trim();return /^(#[0-9a-fA-F]{3,8}|[a-zA-Z]{3,20}|rgba?\([0-9.,\s%]+\)|hsla?\([0-9.,\s%]+\))$/.test(s)?s:"#2f6fb0"};
 function draw(){const cs=["Todos",...new Set(B.map(b=>b[2]))];
-$("filters").innerHTML=cs.map(c=>`<button class="chip ${c==cat?"on":""}" data-cat="${esc(c)}" onclick="cat=this.dataset.cat;draw()" title="${esc(c)}">${esc(c)}<small>Gratis</small></button>`).join("");
+$("filters").innerHTML=cs.map(c=>`<button class="chip ${c==cat?"on":""}" data-cat="${esc(c)}" aria-pressed="${c==cat}" onclick="cat=this.dataset.cat;draw()" title="${esc(c)}">${esc(c)}<small>Gratis</small></button>`).join("");
 const ord=(a,b)=>a.b[0].localeCompare(b.b[0],"es");
 $("grid").innerHTML=B.map((b,i)=>({b,i})).filter(o=>cat=="Todos"||o.b[2]==cat).sort(ord).map(({b,i})=>{
 const accion=b[6]?`<button class="btn gratis" onclick="descargar(${i})">${esc(TXT.botonDescargar)}</button>`:(b[7]?`<button class="btn gratis" onclick="freeBook(${i})">${esc(TXT.botonGratis)}</button>`:`<button class="btn gratis" disabled>Próximamente</button>`);
@@ -251,7 +253,7 @@ const total=()=>aporte;
 function upd(){cart=cart.filter(k=>rowOf(k));$("cnt").textContent=cart.length;
 $("items").innerHTML=cart.length?cart.map((k,idx)=>{const r=rowOf(k);const i=B.indexOf(r);
 const d=r[6]?`<button class="btn gratis" onclick="descargar(${i})">Descargar</button>`:(r[7]?`<button class="btn gratis" onclick="freeBook(${i})">Leer gratis</button>`:"");
-return `<div class="item"><span>${esc(r[0])}</span><span class="row" style="gap:8px">${d} <a href="#" onclick="rmAt(${idx});return false">✕</a></span></div>`}).join(""):"<p class='sub'>Tu lista está vacía.</p>";
+return `<div class="item"><span>${esc(r[0])}</span><span class="row" style="gap:8px">${d} <a href="#" aria-label="Quitar ${esc(r[0])}" onclick="rmAt(${idx});return false">✕</a></span></div>`}).join(""):"<p class='sub'>Tu lista está vacía.</p>";
 saveCart()}
 function openCart(){closeAll();lastTrigger=document.activeElement;$("cart").classList.add("show");focusPanel("cart")}
 function closeAll(){const ae=document.activeElement,volvia=ae&&ae.closest&&ae.closest(".over");["cart","pay"].forEach(x=>$(x).classList.remove("show"));if(volvia||!ae||ae===document.body){const t=lastTrigger;if(t&&t.focus)try{t.focus()}catch(e){}}}
@@ -276,9 +278,9 @@ function checkout(){openAportes()}
 // desarrollo tecnológico. No hay pedido ni verificación: es un gesto voluntario.
 function aporteSet(v){aporte=clampAporte(v);method(lastMethod)}
 function aporteInput(){const e=document.getElementById("ap-monto");if(!e)return;const v=+e.value;if(Number.isFinite(v)&&v>0)aporte=clampAporte(v);method(lastMethod)}
-function openAportes(){orderCode=orderCode||newOrder();if(!aporte||aporte<+APOR.montoMin)aporte=clampAporte(APOR.montoMin);closeAll();lastTrigger=document.activeElement;$("pay").classList.add("show");method(METODOS[0]);focusPanel("pay")}
+function openAportes(){orderCode=newOrder();if(!aporte||aporte<+APOR.montoMin)aporte=clampAporte(APOR.montoMin);closeAll();lastTrigger=document.activeElement;$("pay").classList.add("show");method(METODOS[0]);focusPanel("pay")}
 function method(m){if(!METODOS.includes(m))m=METODOS[0];lastMethod=m;const t=ETIQ;
-const quick=(APOR.montos||[]).map(v=>`<button type="button" class="chip ${aporte==v?"on":""}" onclick="aporteSet(${v})">$${v}</button>`).join("");
+const quick=(APOR.montos||[]).map(v=>`<button type="button" class="chip ${aporte==v?"on":""}" aria-pressed="${aporte==v}" onclick="aporteSet(${v})">$${v}</button>`).join("");
 const form={card:`<input placeholder="Nombre en la tarjeta"><input placeholder="Número de tarjeta" inputmode="numeric"><div class="row" style="gap:8px"><input placeholder="MM/AA"><input placeholder="CVC"></div><p class="note">Demo: no se procesa ningún cobro y estos campos no se envían a ningún servidor. Para aportar de verdad usa <b>Pago Móvil</b> o <b>Cripto</b>.</p>`,
 zinli:`<p>Aporta con tu tarjeta virtual Zinli.</p><input placeholder="Nombre en la tarjeta"><input placeholder="Número de la tarjeta Zinli" inputmode="numeric"><div class="row" style="gap:8px"><input placeholder="MM/AA"><input placeholder="CVC"></div><p class="note">Demo: no se procesa ningún cobro; el envío se hace desde la app de Zinli.</p>${ZINLI_USER?`<p class="note">«Pide y Recibe»: ${ZINLI_USER}.</p>`:""}`,
 paypal:`<p>Aporta con PayPal.</p><a class="btn alt" style="display:block;width:100%;text-align:center;text-decoration:none;box-sizing:border-box" href="${paypalLink(total())}" target="_blank" rel="noopener">Aportar ${f(total())} con PayPal</a><p class="note">Al volver de PayPal, pulsa «Ya aporté».</p>`,bank:`<p>Aporte por <b>Pago Móvil</b> a <b>${PAGOMOVIL.banco}</b> (código ${PAGOMOVIL.codigo}).</p>
@@ -291,7 +293,7 @@ paypal:`<p>Aporta con PayPal.</p><a class="btn alt" style="display:block;width:1
 </div>
 <p class="note" id="pm-rate">Consultando la tasa BCV…</p>
 ${PAGOMOVIL_LINK?`<a class="btn alt" style="display:block;width:100%;text-align:center;text-decoration:none;box-sizing:border-box;margin-top:10px" href="${PAGOMOVIL_LINK}" target="_blank" rel="noopener">Abrir Mercantil en línea</a>`:""}
-${QR_PM?`<img class="pm-qr" src="${QR_PM}" alt="QR de Pago Móvil" onerror="this.remove()">`:""}`,crypto:`<p>Aporte con <b>Binance Pay</b> (USDT/USDC). El importe es 1:1 con los dólares.</p>
+${QR_PM?`<img class="pm-qr" src="${QR_PM}" alt="QR de Pago Móvil" loading="lazy" decoding="async" onerror="this.remove()">`:""}`,crypto:`<p>Aporte con <b>Binance Pay</b> (USDT/USDC). El importe es 1:1 con los dólares.</p>
 <div class="pm-data">
 <div class="pm-row"><span>Binance ID</span><b>${BINANCE.id}</b><button type="button" class="btn ghost cpy" onclick="copyText('${BINANCE.id}')">Copiar</button></div>
 <div class="pm-row"><span>Correo</span><b>${BINANCE.email}</b><button type="button" class="btn ghost cpy" onclick="copyText('${BINANCE.email}')">Copiar</button></div>
@@ -300,11 +302,11 @@ ${QR_PM?`<img class="pm-qr" src="${QR_PM}" alt="QR de Pago Móvil" onerror="this
 <div class="pm-row"><span>Concepto</span><b>${orderCode}</b><button type="button" class="btn ghost cpy" onclick="copyText('${orderCode}')">Copiar</button></div>
 </div>
 <p class="note">Seguridad: nunca pedimos claves privadas, frases semilla ni códigos 2FA. Verifica el destinatario antes de aportar.</p>
-${QR_CRYPTO?`<img class="pm-qr" src="${QR_CRYPTO}" alt="QR de Binance Pay" onerror="this.remove()">`:""}`}[m];
+${QR_CRYPTO?`<img class="pm-qr" src="${QR_CRYPTO}" alt="QR de Binance Pay" loading="lazy" decoding="async" onerror="this.remove()">`:""}`}[m];
 $("pm").innerHTML=`<h2>${esc(APOR.titulo)} · ${f(total())} USD</h2><p class="note">${esc(APOR.intro)}</p>
-<div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">${quick}<input id="ap-monto" type="number" min="${APOR.montoMin||0}" max="${+APOR.montoMax||0}" step="1" value="${aporte||""}" placeholder="Otro monto (USD)" style="max-width:160px"><button type="button" class="btn ghost" onclick="aporteInput()">Aplicar</button></div>
-<div class="tabs">${METODOS.map(k=>`<button class="chip ${k==m?"on":""}" onclick="method('${k}')">${t[k]}</button>`).join("")}</div>
-<input type="email" id="em" placeholder="Tu correo (opcional, para agradecerte)">${form}
+<div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">${quick}<input id="ap-monto" type="number" min="${APOR.montoMin||0}" max="${+APOR.montoMax||0}" step="1" value="${aporte||""}" placeholder="Otro monto (USD)" inputmode="decimal" aria-label="Otro monto en USD" style="max-width:160px"><button type="button" class="btn ghost" onclick="aporteInput()">Aplicar</button></div>
+<div class="tabs">${METODOS.map(k=>`<button type="button" class="chip ${k==m?"on":""}" aria-pressed="${k==m}" onclick="method('${k}')">${t[k]}</button>`).join("")}</div>
+<input type="email" id="em" placeholder="Tu correo (opcional, para agradecerte)" autocomplete="email" inputmode="email" aria-label="Tu correo (opcional)">${form}
 <button class="btn alt" style="width:100%" onclick="done()">Ya aporté, enviar comprobante</button>
 ${(m=="bank"||m=="crypto")?`<a class="btn wa" id="pm-wa" style="display:block;width:100%;text-align:center;text-decoration:none;box-sizing:border-box;margin-top:10px" href="${waLink("Hola, quiero hacer un aporte a El Morral Digital")}" target="_blank" rel="noopener">Enviar comprobante por WhatsApp</a><p class="note" style="margin-top:12px">Los aportes son voluntarios y sostienen el desarrollo de la tecnología.</p>`:`<p class="note" style="margin-top:12px">Modo demostración: no se procesa ningún cobro real.</p>`}`;
 if(m=="bank")fillBank();else if(m=="crypto")fillCrypto()}
@@ -327,7 +329,7 @@ if(SB_ON){sbInsert("reviews",{name:nombre,rating:s,comment:comentario,status:"pe
 prependRev(s,comentario,nombre,false);e.target.reset()}
 function prependRev(s,comentario,nombre,enviada){
 const d=document.createElement("div");d.className="q";
-d.innerHTML=`<span class="stars">${"★".repeat(s)}${"☆".repeat(5-s)}</span><br>`;
+d.innerHTML=`<span class="stars" aria-label="${s} de 5 estrellas">${"★".repeat(s)}${"☆".repeat(5-s)}</span><br>`;
 const p=document.createElement("span");p.textContent=`“${comentario}” — ${nombre}`+(enviada?" (pendiente de moderación)":"");
 d.appendChild(p);document.querySelector(".rev").prepend(d)}
 hydrate();cart=loadCart();draw();upd();loadBooks();loadRevs();observeSections();

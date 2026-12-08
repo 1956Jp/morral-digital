@@ -3,10 +3,10 @@
 Sitio **estático** para GitHub Pages: `index.html` + `assets/css/styles.css` + JS clásico. **No hay `package.json`, build, tests ni lint**: no inventes comandos de npm/CI. Verificación = `node --check assets/js/*.js` + servir y probar a mano. Catálogo **100 % gratuito**; los «aportes» son donaciones voluntarias (sin pedidos ni cobro automático).
 
 ## Ubicación y repo (leer primero)
-- El CWD `/home/kali/Proyectos/morral-digital` es una **copia root-owned y desfasada** (sin git, con `AGENTS.md`/`README.md` viejos). El repo real es **`morral-digital/`**: edita, sirve y commitea desde ahí.
+- El CWD `/home/kali/Proyectos/morral-digital` es una **copia sin git, sincronizada** con el repo. El repo real es **`morral-digital/`**: edita, sirve y commitea desde ahí.
 - `origin` = `1956Jp/morral-digital`, rama `main`, Pages en `https://1956jp.github.io/morral-digital/` (sitio de proyecto: **rutas relativas**, `.nojekyll` obligatorio).
 - Push: `git -c credential.helper='!gh auth git-credential' push origin main` (el helper global falla). Commit/push solo si se pide.
-- La copia externa solo se puede actualizar con `sudo` (pídeselo al usuario).
+- La copia externa no tiene `.git`; la fuente de verdad sigue siendo `morral-digital/`.
 
 ## Previsualizar
 ```bash
@@ -18,7 +18,7 @@ node --check assets/js/*.js    # única comprobación automatizable
 
 ## Estructura y cacheo
 - `index.html` carga **`config.js` → `data.js` → `app.js`** como scripts clásicos con globales (sin ESM). El orden importa: `CFG`, `B`, y `app.js` que los consume.
-- Al tocar CSS/JS **sube todos los `?v=N`** de `index.html` al mismo valor (hoy `?v=42`); Pages cachea y sin eso el navegador sirve lo viejo.
+- Al tocar CSS/JS **sube todos los `?v=N`** de `index.html` al mismo valor (hoy `?v=44`); Pages cachea y sin eso el navegador sirve lo viejo.
 - `styles.css` usa `.over` + `.over.show{display:flex}` para los modales (lista y aportes): si falta `.show`, los paneles no abren.
 
 ## Configuración (`assets/js/config.js`)
@@ -80,4 +80,4 @@ Esquema `db/supabase_recursos.sql` (aplicado): tablas `materias`/`grados` (catá
 - Modo oscuro solo por CSS (`prefers-color-scheme` + `:root[data-theme="dark"]`); no hay interruptor. La interfaz está en español.
 
 ## Referencias
-- `docs/ESTRUCTURA.md` (mapa de archivos y flujo), `docs/RESULTADOS.md` (informe), `docs/PENDIENTES.md` (EmailJS 404 a reconectar, copia externa por sudo, próximos pasos), `docs/INFORME-SEGURIDAD.md`, `books/MANIFIESTO.md` (obligatorio por título), `emailjs/README.md`, `README.md`.
+- `docs/ESTRUCTURA.md` (mapa de archivos y flujo), `docs/RESULTADOS.md` (informe), `docs/PENDIENTES.md` (EmailJS verificado, copia externa sincronizada, próximos pasos), `docs/INFORME-SEGURIDAD.md`, `books/MANIFIESTO.md` (obligatorio por título), `emailjs/README.md`, `README.md`.

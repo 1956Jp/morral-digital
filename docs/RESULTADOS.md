@@ -60,9 +60,10 @@ voluntarios** y descarga libre vía Edge Function.
 - **Reconciliación de git** (iteración anterior). Se fusionó el `origin/main`
   divergente (subidas manuales por la web) conservando la versión local y
   eliminando duplicados (`drago-caso-venezuela.pdf` y 3 `.sql` en la raíz).
-- **Correo.** `sendMail()` registra errores de EmailJS. Queda el correo de
-  descarga gratuita (`freeSend`/`notifyFree`: enlace a la fuente + ref. `GR-XXXXXX`
-  en `solicitudes`); el aviso al admin (`notifyOrder`) se eliminó.
+- **Correo.** `sendMail()` registra errores de EmailJS. El correo de descarga gratuita
+  (`freeSend`/`notifyFree`: enlace a la fuente + ref. `GR-XXXXXX` en `solicitudes`)
+  quedó verificado el 2026-12-06 con `200 OK` y la ref. `GR-U0DW7Y`; el aviso al admin
+  (`notifyOrder`) se eliminó.
 - **Limpieza.** Se eliminó un `index.ts` duplicado subido a la raíz.
 
 ## 3. Pendiente / bloqueos
@@ -70,7 +71,7 @@ voluntarios** y descarga libre vía Edge Function.
 | # | Pendiente | Detalle |
 | --- | --- | --- |
 | B1 | **Subir los archivos al bucket `libros`** | **Hecho:** 7 de 8 archivos subidos y verificados (URL firmada → descarga íntegra). `La República Argentina y el caso de Venezuela` (69 MB) excede el límite global de subida (50 MB, plan Free): queda solo como enlace a su fuente; se subiría si se eleva el límite del proyecto. Script: `SUPABASE_URL=… SUPABASE_SERVICE_ROLE_KEY=… ./db/subir_libros.sh`. |
-| B2 | **Probar el envío de EmailJS** | `publicKey` renovada, pero `serviceId`/`templateCliente` conservan IDs de la cuenta anterior (`404 Account not found`): hay que reconectar el Service, recrear la plantilla de `emailjs/plantilla-cliente.html` y actualizar los IDs en `config.js`; luego verificar el *Allowlist* y probar el correo (que el solicitante entre en `solicitudes`). |
+| B2 | ~~Probar el envío de EmailJS~~ | **Hecho (2026-12-06):** prueba real con `abogjoseperez014@gmail.com` → `200 OK`; fila `GR-U0DW7Y` en `solicitudes` con el enlace de la edición de 1900. Solo falta confirmar la recepción en la bandeja/spam. |
 | B3 | ~~Push a GitHub~~ | **Hecho:** `main` empujado a `origin/main` (commit `acbad34`). |
 | N1 | Reescribir historia (opcional) | Una edición descartada con copyright sigue en el historial (`b8e7945`); requiere force-push. |
 
@@ -79,7 +80,7 @@ voluntarios** y descarga libre vía Edge Function.
 - `node --check assets/js/*.js` → OK.
 - Navegador: catálogo carga 26 libros (todos «Gratis») desde Supabase; 7 con botón **Descargar** (archivo en el bucket) y 19 con **Leer gratis** (enlace); **0 errores** en consola.
 - `entregar` (modelo actual): valida el nombre del archivo y devuelve URL firmada; sin bucket/objeto → error claro. Verificado end-to-end: URL firmada de `ariel.pdf` descarga 9.046.532 B idénticos al original.
-- Descarga gratuita (`freeSend`) → ref. `GR-XXXXXX` en `solicitudes` y correo con el enlace de la fuente.
+- Descarga gratuita (`freeSend`) → ref. `GR-U0DW7Y` en `solicitudes` y correo con el enlace de la edición de 1900; API EmailJS `200 OK` (2026-12-06).
 - Aviso de Supabase: 0 de seguridad; solo INFO de índices sin uso.
 - *(Modelo anterior, histórico:)* `saveOrder` → HTTP 200 con pedidos `pending_review`; `entregar` exigía correo + `status='paid'` y devolvía `kind:"none"` con el bucket vacío; el reclamo de pedido pendiente mostraba «Tu pago aún no está verificado…».
 
@@ -94,7 +95,7 @@ voluntarios** y descarga libre vía Edge Function.
 ## 6. Próximos pasos
 
 1. **B1** → hecho (7/8 subidos y verificados); solo `La República Argentina y el caso de Venezuela` queda como enlace por el límite de tamaño.
-2. **B2** → verificar el *Allowlist* de EmailJS y probar el correo de descarga gratuita.
+2. **B2** → hecho (EmailJS `200 OK`, ref. `GR-U0DW7Y`); solo falta confirmar la recepción en la bandeja/spam.
 3. **B3** → hecho (push a `origin/main`); activar GitHub Pages.
 4. **Fase 0** → hecha la parte web (escapado XSS con `esc()`, Esc al cerrar,
    trampa de foco/foco inicial y `role="dialog"`/`aria-modal` en los paneles;

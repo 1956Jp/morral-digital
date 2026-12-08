@@ -4,7 +4,10 @@
 **Alcance:** revisión de seguridad, depuración de código e integración de (a) envío del
 enlace de descarga por correo (EmailJS) y (b) pasarela de aportes a la administración
 (Pago Móvil / Binance Pay).
-**Repositorio:** `/home/kali/Descargas/morral-digital/morral-digital` (sitio estático, sin build).
+**Repositorio:** `/home/kali/Proyectos/morral-digital/morral-digital` (sitio estático, sin build).
+
+> **Actualización 2026-12-06:** EmailJS quedó operativo (prueba real `200 OK`, ref.
+> `GR-U0DW7Y`); el `404` descrito abajo es histórico. Ver `docs/PENDIENTES.md` §1.
 
 ---
 

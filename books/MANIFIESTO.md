@@ -46,7 +46,7 @@ gratuito: no se vende nada.
 | El Filibusterismo | José Rizal | 1896 | 1966 | Antiimperialista | `el-filibusterismo.epub` | gutenberg.org/ebooks/30903 | Dominio público | 2026-10-12 |
 | Manifiesto de Cartagena | Simón Bolívar | 1830 | 1901 | Bolivariano | — (enlace) | es.wikisource.org/wiki/Manifiesto_de_Cartagena | Dominio público | 2026-10-12 |
 | Ismaelillo | José Martí | 1895 | 1965 | Martiano | — (enlace) | es.wikisource.org/wiki/Ismaelillo | Dominio público | 2026-10-12 |
-| El presidio político en Cuba | José Martí | 1895 | 1965 | Martiano | — (enlace) | es.wikisource.org/wiki/El_presidio_político_en_Cuba | Dominio público | 2026-10-12 |
+| El presidio político en Cuba | José Martí | 1895 | 1965 | Martiano | — (enlace) | books.google.com/books?id=kgITAAAAYAAJ&pg=PA3 — Martí: Cuba. 1900-1901, ed. Gonzalo de Quesada (1900); texto completo | Dominio público | 2026-12-06 |
 | Respuesta a Sor Filotea de la Cruz | Sor Juana Inés de la Cruz | 1695 | 1765 | Latinoamericano | — (enlace) | marxists.org/espanol/tematica/mujer/autores/sorjuana | Dominio público | 2026-10-12 |
 | Siete ensayos de interpretación de la realidad peruana | José Carlos Mariátegui | 1930 | 2000 | Marxista | — (enlace) | marxists.org/espanol/mariateg/1928/7ensayos | Dominio público | 2026-10-12 |
 | Política | Aristóteles | 322 a.C. | — | Clásico | — (enlace) | archive.org/details/B091965 — trad. Pedro Simón Abril (†1595); reimpresión Madrid: Nuestra Raza (datos IA: 1910?) | Dominio público | 2026-10-17 |
